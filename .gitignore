@@ -1,0 +1,10 @@
+# Ignore environment files if any
+.env
+# OS files
+.DS_Store
+Thumbs.db
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
