@@ -6,6 +6,15 @@
 > 当超过 500 条时轮替：重命名为 log-YYYY.md，开始新日志。
 
 ## [2026-05-13] create | Wiki initialized
-- Domain: 小学数学四年级下册
+- Domain: 北师大版小学数学四年级下册
 - Structure created with SCHEMA.md, index.md, log.md
-- 8 个教学单元目录已就绪：四则运算、运算定律、小数、三角形、图形运动、统计、数学广角
+
+## [2026-05-13] ingest | 义务教育教科书·数学四年级下册.pdf
+- Source: 本地PDF（北师大版，117页，扫描版）
+- Saved to: raw/papers/beishida-ban-si-nianji-xia-ce.pdf
+- Created 16 concept pages covering all 8 teaching units:
+  - 小数意义、读写、比较、性质、加减法（5 pages）
+  - 三角形特性、分类、内角和、四边形分类（4 pages）
+  - 小数乘法、整理与复习、观察物体、方程、数学好玩、数据统计、总复习（7 pages）
+- Updated SCHEMA.md with actual textbook structure
+- Updated index.md with all 16 pages
